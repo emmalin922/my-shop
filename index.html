@@ -208,7 +208,7 @@ const SHOP={
   ship:60,
   bank:'範例銀行 (000)　帳號 0000-0000-0000-00　戶名 小日子',
   contact:'IG 私訊 @your_shop',
-  orderUrl:''   // 上線時填 Google 試算表接單網址，訂單會自動送到你那裡
+  orderUrl:'https://formsubmit.co/ajax/ppomg19@gmail.com'   // 訂單會寄到這個信箱
 };
 /* sale: 原價；p: 售價 */
 const P=[
@@ -323,7 +323,9 @@ document.addEventListener('submit',async e=>{
    +(v('ig')?`\n聯絡帳號：${v('ig')}`:'')+(v('nt')?`\n備註：${v('nt')}`:'')+(pay==='銀行轉帳'?`\n\n轉帳資訊：${SHOP.bank}`:'');
   if(SHOP.orderUrl){
     $('#sendBtn').disabled=true;$('#sendBtn').textContent='送出中…';
-    try{await fetch(SHOP.orderUrl,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({no,list,total,pay,name:v('nm'),phone:v('ph'),store:v('st'),contact:v('ig'),note:v('nt')})})}
+    try{const r=await fetch(SHOP.orderUrl,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({_subject:`新訂單 ${no}｜${money(total)}｜${pay}`,_template:'table',_captcha:'false','訂單編號':no,'商品':list,'總計':money(total),'付款方式':pay,'收件人':v('nm'),'手機':v('ph'),'7-11門市':v('st'),'聯絡帳號':v('ig'),'備註':v('nt'),'完整訂單':lastOrder})});
+      if(!r.ok)throw 0}
     catch(x){err.textContent='送出失敗，請檢查網路後再試一次';$('#sendBtn').disabled=false;$('#sendBtn').textContent='送出訂單';return}
   }
   track('Purchase',{value:total,content_ids:items().map(x=>x.id),content_type:'product'});
