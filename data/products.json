@@ -1,0 +1,90 @@
+[
+  {
+    "name": "玫瑰琥珀香氛蠟燭",
+    "image": "",
+    "price": 357,
+    "original_price": 420,
+    "category": "香氛",
+    "desc": "大豆蠟，暖暖的玫瑰木質香",
+    "tag": "冬季限定",
+    "hidden": false,
+    "art": "candle"
+  },
+  {
+    "name": "霧粉手捏陶杯",
+    "image": "",
+    "price": 298,
+    "original_price": 350,
+    "category": "餐廚",
+    "desc": "每一只弧度都不一樣，350ml",
+    "tag": "",
+    "hidden": false,
+    "art": "mug"
+  },
+  {
+    "name": "奶霜小熊抱枕",
+    "image": "",
+    "price": 390,
+    "original_price": 0,
+    "category": "療癒小物",
+    "desc": "絨毛超軟，追劇的最佳夥伴",
+    "tag": "人氣",
+    "hidden": false,
+    "art": "bear"
+  },
+  {
+    "name": "圓肚玻璃小花瓶",
+    "image": "",
+    "price": 260,
+    "original_price": 0,
+    "category": "居家",
+    "desc": "插一枝花，桌面就有了表情",
+    "tag": "",
+    "hidden": false,
+    "art": "vase"
+  },
+  {
+    "name": "柔霧手帳本",
+    "image": "",
+    "price": 220,
+    "original_price": 0,
+    "category": "文具",
+    "desc": "A6 點陣內頁，紙感溫潤好寫",
+    "tag": "",
+    "hidden": false,
+    "art": "note"
+  },
+  {
+    "name": "愛心珍珠鑰匙圈",
+    "image": "",
+    "price": 180,
+    "original_price": 0,
+    "category": "配件",
+    "desc": "淡淡珠光，掛包包很有質感",
+    "tag": "",
+    "hidden": false,
+    "art": "key"
+  },
+  {
+    "name": "羊毛混紡居家襪",
+    "image": "",
+    "price": 169,
+    "original_price": 199,
+    "category": "療癒小物",
+    "desc": "冬天腳不冷，22–25cm",
+    "tag": "",
+    "hidden": false,
+    "art": "sock"
+  },
+  {
+    "name": "花瓣陶瓷杯墊",
+    "image": "",
+    "price": 199,
+    "original_price": 0,
+    "category": "餐廚",
+    "desc": "吸水快乾，兩入一組",
+    "tag": "",
+    "hidden": false,
+    "art": "coaster"
+  }
+]

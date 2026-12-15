@@ -1,0 +1,41 @@
+media:
+  input: images
+  output: images
+content:
+  - name: products
+    label: 商品
+    type: file
+    path: data/products.json
+    list: true
+    fields:
+      - { name: name, label: 商品名稱, type: string, required: true }
+      - { name: image, label: 商品照片, type: image, description: "建議用直式 4:5 的照片" }
+      - { name: price, label: 售價, type: number, required: true }
+      - { name: original_price, label: 原價（有打折才填，沒有填 0）, type: number }
+      - { name: category, label: 分類, type: string, description: "例如：香氛、餐廚、療癒小物" }
+      - { name: desc, label: 一句介紹, type: text }
+      - { name: tag, label: 角標, type: string, description: "例如：人氣、新品、限量，不要就留空" }
+      - { name: hidden, label: 先下架, type: boolean }
+      - { name: art, type: string, hidden: true }
+  - name: site
+    label: 首頁圖片與文字
+    type: file
+    path: data/site.json
+    fields:
+      - { name: hero_image, label: 最上面大橫幅的圖, type: image }
+      - { name: hero_title, label: 大橫幅標題（可換行）, type: text }
+      - { name: hero_text, label: 大橫幅小字, type: text }
+      - { name: sale_image, label: 優惠區的圖, type: image }
+      - { name: sale_title, label: 優惠活動名稱, type: string }
+      - { name: sale_big, label: 優惠大字（例如 全館 85 折）, type: string }
+      - { name: sale_text, label: 優惠說明, type: text }
+      - { name: sale_fine, label: 優惠小字（活動期間等）, type: string }
+      - { name: follow_image, label: IG 追蹤區的圖, type: image }
+      - { name: follow_title, label: IG 追蹤區標題, type: string }
+      - { name: follow_text, label: IG 追蹤區說明, type: text }
+      - { name: instagram, label: IG 網址, type: string }
+      - { name: facebook, label: FB 網址, type: string }
+      - { name: line, label: LINE 網址, type: string }
+      - { name: shipping_fee, label: 運費（7-11 賣貨便）, type: number }
+      - { name: bank, label: 轉帳帳號資訊, type: text }
+      - { name: contact, label: 聯絡方式（顯示在下單完成頁）, type: string }

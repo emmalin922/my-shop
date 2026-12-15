@@ -42,6 +42,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{
 .hero{position:relative;background:linear-gradient(160deg,#c98d99,#e9c2c9 60%,#f3dde1);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;min-height:440px;overflow:hidden}
 .hero .art{align-self:end;padding:30px 0 0 20px}
 .hero .art svg{width:100%;display:block}
+.hero .art img,.sale .pic img,.follow .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .art.ph{align-self:stretch;padding:0}
 .hero .txt{padding:40px clamp(16px,4vw,48px);text-align:center}
 .hero h1{color:#fff;font-size:clamp(32px,5vw,50px);margin:0 0 14px;text-shadow:0 1px 12px #7a304055}
 .hero p{margin:0 auto 22px;max-width:22em;font-size:17px}
@@ -135,8 +137,8 @@ pre{white-space:pre-wrap;background:var(--blush);border-radius:6px;padding:12px;
 <div class="hero">
   <div class="art" id="heroArt" aria-hidden="true"></div>
   <div class="txt">
-    <h1>把日子<br>過得溫柔一點</h1>
-    <p>親手挑選的生活雜貨與療癒小物，給每一個認真生活的你。</p>
+    <h1 id="heroT">把日子<br>過得溫柔一點</h1>
+    <p id="heroP">親手挑選的生活雜貨與療癒小物，給每一個認真生活的你。</p>
     <button class="light" id="goShop">逛逛全部商品</button>
   </div>
 </div>
@@ -151,10 +153,10 @@ pre{white-space:pre-wrap;background:var(--blush);border-radius:6px;padding:12px;
 
 <section class="sale wrap" id="sale">
   <div>
-    <h2>冬日療癒祭<b>全館 85 折</b></h2>
-    <p>香氛蠟燭、暖暖抱枕、冬季杯款通通有。冷冷的天，給自己一點小小的溫暖。</p>
+    <h2><span id="saleT">冬日療癒祭</span><b id="saleB">全館 85 折</b></h2>
+    <p id="saleP">香氛蠟燭、暖暖抱枕、冬季杯款通通有。冷冷的天，給自己一點小小的溫暖。</p>
     <button class="light" id="goSale">看優惠商品</button>
-    <p class="fine">活動至 12/31，結帳自動折扣，數量有限售完為止。</p>
+    <p class="fine" id="saleF">活動至 12/31，結帳自動折扣，數量有限售完為止。</p>
   </div>
   <div class="pic" id="saleArt" aria-hidden="true"></div>
 </section>
@@ -176,12 +178,12 @@ pre{white-space:pre-wrap;background:var(--blush);border-radius:6px;padding:12px;
 
 <section class="wrap follow">
   <div>
-    <h2>新品和優惠，IG 最先知道</h2>
-    <p style="color:var(--soft)">追蹤我們的 IG 和 FB，每週分享新到的小物、使用小日常，還有粉絲限定的小驚喜。</p>
+    <h2 id="folT">新品和優惠，IG 最先知道</h2>
+    <p id="folP" style="color:var(--soft)">追蹤我們的 IG 和 FB，每週分享新到的小物、使用小日常，還有粉絲限定的小驚喜。</p>
     <div class="soc">
-      <a href="https://www.instagram.com/" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10a5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4a3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4a1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.4 2.2 2.2 4.4 2.1 7.9C2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.5 2.3 5.7 5.8 5.8c1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.5-.1 5.7-2.3 5.8-5.8c.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.5-2.3-5.7-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1c2.5.1 3.9 1.5 4 4c.1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.5-1.5 3.9-4 4c-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.5-.1-3.9-1.5-4-4c-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.5 1.5-3.9 4-4c1-.1 1.3-.1 4-.1z"/></svg></a>
-      <a href="https://www.facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1c-2.4 0-4 1.5-4 4.1v2.4H7.6V14h2.8v8z"/></svg></a>
-      <a href="https://line.me/" aria-label="LINE"><svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.6 2 11c0 4 3.6 7.3 8.4 7.9c.3.1.8.2.9.5c.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z"/></svg></a>
+      <a id="lnIG" href="https://www.instagram.com/" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10a5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4a3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4a1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.4 2.2 2.2 4.4 2.1 7.9C2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.5 2.3 5.7 5.8 5.8c1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.5-.1 5.7-2.3 5.8-5.8c.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.5-2.3-5.7-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1c2.5.1 3.9 1.5 4 4c.1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.5-1.5 3.9-4 4c-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.5-.1-3.9-1.5-4-4c-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.5 1.5-3.9 4-4c1-.1 1.3-.1 4-.1z"/></svg></a>
+      <a id="lnFB" href="https://www.facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1c-2.4 0-4 1.5-4 4.1v2.4H7.6V14h2.8v8z"/></svg></a>
+      <a id="lnLINE" href="https://line.me/" aria-label="LINE"><svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.6 2 11c0 4 3.6 7.3 8.4 7.9c.3.1.8.2.9.5c.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z"/></svg></a>
     </div>
   </div>
   <div class="pic" id="folArt" aria-hidden="true"></div>
@@ -208,7 +210,7 @@ pre{white-space:pre-wrap;background:var(--blush);border-radius:6px;padding:12px;
 <script>
 {
 /* ====== 店家設定 ====== */
-const SHOP={
+let SHOP={
   name:'可愛上癮',
   ship:60,
   bank:'範例銀行 (000)　帳號 0000-0000-0000-00　戶名 可愛上癮',
@@ -216,7 +218,7 @@ const SHOP={
   orderUrl:'https://formsubmit.co/ajax/ppomg19@gmail.com'   // 訂單會寄到這個信箱
 };
 /* sale: 原價；p: 售價 */
-const P=[
+let P=[
  {id:'candle',n:'玫瑰琥珀香氛蠟燭',c:'香氛',p:357,sale:420,d:'大豆蠟，暖暖的玫瑰木質香',tag:'冬季限定'},
  {id:'mug',n:'霧粉手捏陶杯',c:'餐廚',p:298,sale:350,d:'每一只弧度都不一樣，350ml'},
  {id:'bear',n:'奶霜小熊抱枕',c:'療癒小物',p:390,d:'絨毛超軟，追劇的最佳夥伴',tag:'人氣'},
@@ -240,9 +242,10 @@ const ART={
  coaster:`<g fill="${R1}"><ellipse cx="50" cy="26" rx="14" ry="18"/><ellipse cx="74" cy="46" rx="18" ry="14"/><ellipse cx="64" cy="74" rx="14" ry="18" transform="rotate(-30 64 74)"/><ellipse cx="36" cy="74" rx="14" ry="18" transform="rotate(30 36 74)"/><ellipse cx="26" cy="46" rx="18" ry="14"/></g><circle cx="50" cy="52" r="14" fill="${CR}"/>`
 };
 const svg=id=>`<svg viewBox="0 0 100 100" role="img" aria-label="">${ART[id]||''}</svg>`;
-const pic=x=>x.img?`<img src="${x.img}" alt="${x.n}" style="width:100%;height:100%;object-fit:cover">`:svg(x.id);
+const pic=x=>x.img?`<img src="${String(x.img).replace(/["<>]/g,'')}" alt="${String(x.n).replace(/["<>&]/g,'')}" style="width:100%;height:100%;object-fit:cover">`:svg(x.id);
 const g=(id,x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})">${ART[id]}</g>`;
 const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=n=>'NT$'+n.toLocaleString('zh-TW');
 
 $('#heroArt').innerHTML=`<svg viewBox="0 0 300 200"><ellipse cx="150" cy="196" rx="150" ry="14" fill="#fff" opacity=".25"/>${g('vase',10,30,1.6)}${g('candle',140,60,1.4)}${g('mug',200,96,1.05)}</svg>`;
@@ -256,13 +259,13 @@ const save=()=>{try{localStorage.setItem('cart2',JSON.stringify(cart))}catch(e){
 let cat='全部',step='cart',lastOrder='';
 
 function renderBar(){const cats=['全部','優惠中',...new Set(P.map(x=>x.c))];
-  $('#bar').innerHTML=cats.map(c=>`<button aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join('')}
+  $('#bar').innerHTML=cats.map(c=>`<button aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}
 function renderGrid(){
   $('#grid').innerHTML=P.filter(x=>cat==='全部'||(cat==='優惠中'?x.sale:x.c===cat)).map(x=>`
-   <article class="p"><div class="img">${pic(x)}${x.tag?`<span class="tag">${x.tag}</span>`:''}</div>
-   <h3>${x.n}</h3><small>${x.d}</small>
+   <article class="p"><div class="img">${pic(x)}${x.tag?`<span class="tag">${esc(x.tag)}</span>`:''}</div>
+   <h3>${esc(x.n)}</h3><small>${esc(x.d)}</small>
    <div class="price">${money(x.p)}${x.sale?`<s>${money(x.sale)}</s>`:''}</div>
-   <button class="pri" data-add="${x.id}">加入購物車</button></article>`).join('')}
+   <button class="pri" data-add="${esc(x.id)}">加入購物車</button></article>`).join('')}
 const items=()=>Object.entries(cart).filter(([,q])=>q>0).map(([id,q])=>({...P.find(x=>x.id===id),q})).filter(x=>x.n);
 const sub=()=>items().reduce((s,x)=>s+x.p*x.q,0);
 const sumHTML=()=>`<div class="sum"><span>商品小計</span><span>${money(sub())}</span><span>7-11 賣貨便運費</span><span>${money(SHOP.ship)}</span><b>總計</b><span class="t">${money(sub()+SHOP.ship)}</span></div>`;
@@ -274,8 +277,8 @@ function renderCart(){
     $('#ord').textContent=lastOrder;return}
   if(!n){$('#dTitle').textContent='購物車';db.innerHTML='<p>購物車還是空的，去挑幾樣喜歡的小物吧。</p>';return}
   if(step==='cart'){$('#dTitle').textContent='購物車';
-    db.innerHTML=items().map(x=>`<div class="item"><div class="img">${pic(x)}</div><div><b>${x.n}</b><br><small>${money(x.p)}</small></div>
-      <div class="qty"><button data-dec="${x.id}" aria-label="減少">−</button><span>${x.q}</span><button data-inc="${x.id}" aria-label="增加">+</button></div></div>`).join('')
+    db.innerHTML=items().map(x=>`<div class="item"><div class="img">${pic(x)}</div><div><b>${esc(x.n)}</b><br><small>${money(x.p)}</small></div>
+      <div class="qty"><button data-dec="${esc(x.id)}" aria-label="減少">−</button><span>${x.q}</span><button data-inc="${esc(x.id)}" aria-label="增加">+</button></div></div>`).join('')
       +sumHTML()+'<button class="pri" id="toCheck" style="width:100%">前往結帳</button>';return}
   $('#dTitle').textContent='填寫取貨資料';
   db.innerHTML=`<form id="f" novalidate>
@@ -337,6 +340,29 @@ document.addEventListener('submit',async e=>{
   cart={};save();step='done';renderCart();
 });
 renderBar();renderGrid();renderCart();
+
+/* ====== 從後台資料檔讀內容（data/site.json、data/products.json） ====== */
+const okImg=u=>typeof u==='string'&&/^(https:\/\/|images\/|\/)/.test(u)&&!/["'<>]/.test(u);
+const setT=(id,v)=>{if(v!=null&&v!=='')$('#'+id).textContent=v};
+const setBr=(id,v)=>{if(v)$('#'+id).innerHTML=esc(v).replace(/\n/g,'<br>')};
+const setImg=(id,u,cls)=>{if(okImg(u)){const e=$('#'+id);e.innerHTML=`<img src="${esc(u.replace(/^\//,''))}" alt="">`;if(cls)e.classList.add(cls)}};
+(async()=>{
+  const get=f=>fetch(f+'?t='+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
+  const [site,prods]=await Promise.all([get('data/site.json'),get('data/products.json')]);
+  if(site){
+    setBr('heroT',site.hero_title);setT('heroP',site.hero_text);setImg('heroArt',site.hero_image,'ph');
+    setT('saleT',site.sale_title);setT('saleB',site.sale_big);setT('saleP',site.sale_text);setT('saleF',site.sale_fine);setImg('saleArt',site.sale_image);
+    setT('folT',site.follow_title);setT('folP',site.follow_text);setImg('folArt',site.follow_image);
+    for(const [id,k] of [['lnIG','instagram'],['lnFB','facebook'],['lnLINE','line']]) if(/^https:\/\//.test(site[k]||'')) $('#'+id).href=site[k];
+    if(Number(site.shipping_fee)>0){SHOP.ship=Number(site.shipping_fee);document.querySelectorAll('.ship').forEach(e=>e.textContent=SHOP.ship)}
+    if(site.bank)SHOP.bank=site.bank; if(site.contact)SHOP.contact=site.contact;
+  }
+  if(Array.isArray(prods)&&prods.length){
+    P=prods.filter(x=>x&&x.name&&!x.hidden).map(x=>({id:String(x.art||x.name),n:String(x.name),c:String(x.category||'其他'),p:Number(x.price)||0,
+      sale:Number(x.original_price)>Number(x.price)?Number(x.original_price):0,d:String(x.desc||''),tag:String(x.tag||''),img:okImg(x.image)?x.image.replace(/^\//,''):''}));
+    renderBar();renderGrid();renderCart();
+  }
+})();
 }
 </script>
 </body>
