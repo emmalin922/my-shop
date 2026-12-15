@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>小日子 Little Days｜療癒小物選物店</title>
+<title>可愛上癮｜療癒小物選物店</title>
 <meta name="claude:search" content="乾燥玫瑰色系的療癒小物網店。有大圖橫幅、人氣商品、限時優惠區、購物須知和購物車，客人可選 7-11 賣貨便取貨付款或銀行轉帳下單。優雅粉色、草寫字 logo 與明體標題，類似美妝或選物品牌官網。">
-<meta property="og:title" content="小日子 Little Days｜療癒小物選物店">
+<meta property="og:title" content="可愛上癮｜療癒小物選物店">
 <meta property="og:description" content="把日子過得溫柔一點。生活雜貨與療癒小物，7-11 取貨付款或轉帳都可以。">
 <!-- ▼ Meta Pixel 基本程式碼貼在這裡 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,7 +24,7 @@ a{color:inherit}
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:20px;height:68px}
 .logo{font-family:"Great Vibes",cursive;font-size:34px;color:var(--deep);margin-right:auto;line-height:1;text-decoration:none}
-.logo small{font:500 13px "Noto Serif TC",serif;margin-left:6px;letter-spacing:.1em}
+.logo .zh{font:700 26px "Noto Serif TC",serif;letter-spacing:.08em}.logo small{font-family:"Great Vibes",cursive;font-size:22px;margin-left:8px}
 nav a{text-decoration:none;color:var(--soft);margin-left:18px;font-size:15px}
 @media(max-width:700px){nav{display:none}}
 button{border:0;border-radius:999px;font:500 15px "Noto Sans TC",sans-serif;cursor:pointer;min-height:44px;padding:0 22px}
@@ -121,7 +121,7 @@ pre{white-space:pre-wrap;background:var(--blush);border-radius:6px;padding:12px;
 <body>
 <div class="page">
 <header><div class="wrap">
-  <a class="logo" href="#top">Little Days<small>小日子</small></a>
+  <a class="logo" href="#top"><span class="zh">可愛上癮</span><small>cute addiction</small></a>
   <nav><a href="#shop">全部商品</a><a href="#sale">限時優惠</a><a href="#how">購物須知</a></nav>
   <button class="pri" id="cartBtn" aria-label="打開購物車">購物車<span id="count">0</span></button>
 </div></header>
@@ -185,12 +185,12 @@ pre{white-space:pre-wrap;background:var(--blush);border-radius:6px;padding:12px;
 
 <footer><div class="wrap">
   <div class="cols">
-    <div><a class="logo" href="#top">Little Days</a><p>療癒小物選物店<br>客服時間 週一至週五 10:00–18:00</p></div>
+    <div><a class="logo" href="#top"><span class="zh">可愛上癮</span></a><p>可愛生活小物選物店<br>客服時間 週一至週五 10:00–18:00</p></div>
     <div><h4>快速連結</h4><ul><li><a href="#shop">全部商品</a></li><li><a href="#sale">限時優惠</a></li><li><a href="#how">購物須知</a></li></ul></div>
-    <div><h4>聯絡我們</h4><ul><li>IG：@your_shop</li><li>FB：小日子 Little Days</li></ul></div>
+    <div><h4>聯絡我們</h4><ul><li>IG：@your_shop</li><li>FB：可愛上癮</li></ul></div>
   </div>
 </div>
-<div class="copy">© 2026 小日子 Little Days</div></footer>
+<div class="copy">© 2026 可愛上癮</div></footer>
 </div>
 
 <div id="mask"></div>
@@ -204,9 +204,9 @@ pre{white-space:pre-wrap;background:var(--blush);border-radius:6px;padding:12px;
 {
 /* ====== 店家設定 ====== */
 const SHOP={
-  name:'小日子 Little Days',
+  name:'可愛上癮',
   ship:60,
-  bank:'範例銀行 (000)　帳號 0000-0000-0000-00　戶名 小日子',
+  bank:'範例銀行 (000)　帳號 0000-0000-0000-00　戶名 可愛上癮',
   contact:'IG 私訊 @your_shop',
   orderUrl:'https://formsubmit.co/ajax/ppomg19@gmail.com'   // 訂單會寄到這個信箱
 };
@@ -316,7 +316,7 @@ document.addEventListener('submit',async e=>{
   if(!v('nm')||!v('st')){err.textContent='請填寫姓名和取貨門市';return}
   if(!/^09\d{8}$/.test(v('ph').replace(/\D/g,''))){err.textContent='手機號碼格式是 09 開頭共 10 碼';return}
   const pay=document.querySelector('input[name=pay]:checked').value;
-  const d=new Date(),no='LD'+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+String(Math.floor(Math.random()*9000)+1000);
+  const d=new Date(),no='KA'+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+String(Math.floor(Math.random()*9000)+1000);
   const total=sub()+SHOP.ship,list=items().map(x=>`${x.n} x${x.q}`).join('、');
   lastOrder=`【${SHOP.name} 訂單 ${no}】\n`+items().map(x=>`・${x.n} x${x.q}　${money(x.p*x.q)}`).join('\n')
    +`\n運費：${money(SHOP.ship)}\n總計：${money(total)}\n付款：${pay}\n收件人：${v('nm')}\n手機：${v('ph')}\n7-11 門市：${v('st')}`
