@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小日子 Little Days｜療癒小物選物店</title>
+<meta name="claude:search" content="乾燥玫瑰色系的療癒小物網店。有大圖橫幅、人氣商品、限時優惠區、購物須知和購物車，客人可選 7-11 賣貨便取貨付款或銀行轉帳下單。優雅粉色、草寫字 logo 與明體標題，類似美妝或選物品牌官網。">
+<meta property="og:title" content="小日子 Little Days｜療癒小物選物店">
+<meta property="og:description" content="把日子過得溫柔一點。生活雜貨與療癒小物，7-11 取貨付款或轉帳都可以。">
+<!-- ▼ Meta Pixel 基本程式碼貼在這裡 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#1e1418);--blush:light-dark(#f4dfe3,#3a252c);--rose:light-dark(#d9a5ae,#5a3540);--deep:light-dark(#6e2f40,#f2c9d1);
+--ink:light-dark(#3d2229,#f6e6e9);--soft:light-dark(#86636b,#c9a6ae);--btn:#a8596b;--line:light-dark(#ecd2d7,#4a3038)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--blush);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif TC",serif;color:var(--deep);font-weight:700;line-height:1.2}
+a{color:inherit}
+.page{max-width:1240px;margin:0 auto;background:var(--bg);box-shadow:0 0 0 1px var(--line)}
+.wrap{padding:0 clamp(16px,4vw,48px)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.logo{font-family:"Great Vibes",cursive;font-size:34px;color:var(--deep);margin-right:auto;line-height:1;text-decoration:none}
+.logo small{font:500 13px "Noto Serif TC",serif;margin-left:6px;letter-spacing:.1em}
+nav a{text-decoration:none;color:var(--soft);margin-left:18px;font-size:15px}
+@media(max-width:700px){nav{display:none}}
+button{border:0;border-radius:999px;font:500 15px "Noto Sans TC",sans-serif;cursor:pointer;min-height:44px;padding:0 22px}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--btn);outline-offset:2px}
+.pri{background:var(--btn);color:#fff}
+.light{background:#fff;color:var(--deep)}
+.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+#count{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:11px;background:#fff;color:var(--btn);font-size:13px;margin-left:6px}
+/* hero */
+.hero{position:relative;background:linear-gradient(160deg,#c98d99,#e9c2c9 60%,#f3dde1);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;min-height:440px;overflow:hidden}
+.hero .art{align-self:end;padding:30px 0 0 20px}
+.hero .art svg{width:100%;display:block}
+.hero .txt{padding:40px clamp(16px,4vw,48px);text-align:center}
+.hero h1{color:#fff;font-size:clamp(32px,5vw,50px);margin:0 0 14px;text-shadow:0 1px 12px #7a304055}
+.hero p{margin:0 auto 22px;max-width:22em;font-size:17px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero .txt{order:-1;padding-bottom:0}.hero .art{padding:10px 30px 0}}
+section{padding:56px 0}
+.center{text-align:center}
+.sec-h{font-size:clamp(28px,4vw,40px);margin:0 0 6px}
+.sub{color:var(--soft);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+.p{display:flex;flex-direction:column;gap:4px;text-align:center}
+.p .img{background:var(--blush);aspect-ratio:4/5;display:grid;place-items:center;position:relative;overflow:hidden}
+.p .img svg{width:72%}
+.p .tag{position:absolute;top:10px;left:10px;background:var(--bg);color:var(--deep);font-size:12px;padding:2px 10px;border-radius:999px}
+.p h3{font-size:17px;margin:10px 0 0;color:var(--ink)}
+.p small{color:var(--soft);font-size:13px;line-height:1.5}
+.price{font-family:"Noto Serif TC",serif;color:var(--deep);font-size:18px}
+.price s{color:var(--soft);font-size:14px;margin-left:6px}
+.p button{margin-top:6px;border-radius:4px;min-height:40px;font-size:14px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 26px}
+.bar button{min-height:38px;font-size:14px;background:transparent;color:var(--soft);border:1px solid var(--line)}
+.bar button[aria-pressed=true]{background:var(--deep);color:var(--bg);border-color:var(--deep)}
+/* sale */
+.sale{background:var(--rose);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center}
+.sale h2{font-size:clamp(30px,4.6vw,46px);margin:0 0 12px;color:#fff}
+.sale h2 b{display:block;font-size:1.15em}
+.sale p{color:#fff;margin:0 0 20px;max-width:24em}
+.sale .pic{background:#f6e3e6;border-radius:6px;padding:18px}
+.sale .pic svg{width:100%;display:block}
+.sale .fine{font-size:13px;opacity:.85;margin-top:14px}
+@media(max-width:760px){.sale{grid-template-columns:minmax(0,1fr)}}
+:root[data-theme=dark] .sale h2,:root[data-theme=dark] .sale p{color:#fff}
+/* why */
+.why{background:var(--blush);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.why div{background:var(--bg);padding:24px;border-radius:6px}
+.why h3{margin:10px 0 6px;font-size:20px}
+.why svg{width:40px;height:40px}
+@media(max-width:760px){.why{grid-template-columns:minmax(0,1fr)}}
+.follow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px;align-items:center}
+.follow h2{font-size:clamp(26px,3.6vw,36px);margin:0 0 10px}
+.soc{display:flex;gap:10px;margin-top:16px}
+.soc a{width:44px;height:44px;border-radius:50%;background:var(--deep);color:var(--bg);display:grid;place-items:center;text-decoration:none}
+.soc svg{width:20px;height:20px;fill:currentColor}
+.follow .pic{background:var(--blush);aspect-ratio:1;display:grid;place-items:center;border-radius:6px}
+.follow .pic svg{width:70%}
+@media(max-width:760px){.follow{grid-template-columns:minmax(0,1fr)}}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:500}
+footer{border-top:1px solid var(--line);padding:36px 0 0}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;font-size:14px;color:var(--soft)}
+footer h4{font-family:"Noto Serif TC",serif;color:var(--deep);margin:0 0 8px;font-size:16px}
+footer ul{list-style:none;margin:0;padding:0}footer li a{text-decoration:none}
+.copy{background:var(--rose);color:#fff;text-align:center;font-size:13px;padding:10px;margin-top:30px}
+.note{font-size:13px;color:var(--soft)}
+/* drawer */
+#mask{position:fixed;inset:0;background:#3d222966;display:none;z-index:9}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg);z-index:10;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column}
+.open #mask{display:block}.open #drawer{transform:none}
+@media(prefers-reduced-motion:reduce){#drawer{transition:none}}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--line)}
+.dh h2{margin:0;font-size:22px}
+.db{flex:1;overflow:auto;padding:16px 18px}
+.item{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.item .img{background:var(--blush);aspect-ratio:1;display:grid;place-items:center}
+.item svg{width:80%}
+.qty{display:flex;align-items:center;gap:4px}
+.qty button{min-height:36px;min-width:36px;padding:0;background:var(--blush);color:var(--ink)}
+.sum{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:14px 0}
+.sum .t{font-family:"Noto Serif TC",serif;font-size:22px;color:var(--deep)}
+label{display:block;font-size:14px;margin:12px 0 4px;color:var(--soft)}
+input,textarea{width:100%;font:16px "Noto Sans TC",sans-serif;padding:10px 12px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pay label{margin:0;border:1px solid var(--line);border-radius:6px;padding:10px;cursor:pointer;color:var(--ink)}
+.pay input{width:auto;min-height:0;margin-right:6px}
+.pay label:has(input:checked){border-color:var(--btn);background:var(--blush)}
+.box{background:var(--blush);border-radius:6px;padding:12px 14px;font-size:14px;margin-top:10px}
+pre{white-space:pre-wrap;background:var(--blush);border-radius:6px;padding:12px;font-size:14px}
+.err{color:var(--btn);font-size:14px;min-height:1.2em}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--deep);color:var(--bg);padding:10px 18px;border-radius:999px;z-index:20;display:none}
+</style>
+</head>
+<body>
+<div class="page">
+<header><div class="wrap">
+  <a class="logo" href="#top">Little Days<small>小日子</small></a>
+  <nav><a href="#shop">全部商品</a><a href="#sale">限時優惠</a><a href="#how">購物須知</a></nav>
+  <button class="pri" id="cartBtn" aria-label="打開購物車">購物車<span id="count">0</span></button>
+</div></header>
+
+<main id="top">
+<div class="hero">
+  <div class="art" id="heroArt" aria-hidden="true"></div>
+  <div class="txt">
+    <h1>把日子<br>過得溫柔一點</h1>
+    <p>親手挑選的生活雜貨與療癒小物，給每一個認真生活的你。</p>
+    <button class="light" id="goShop">逛逛全部商品</button>
+  </div>
+</div>
+
+<section class="wrap center" id="shop">
+  <h2 class="sec-h">人氣選物</h2>
+  <p class="sub">這些是大家最常帶回家的小物</p>
+  <div class="bar" id="bar"></div>
+  <div class="grid" id="grid"></div>
+  <p class="note" style="margin-top:22px">店名、商品、價格與優惠皆為範例，會換成你的實拍照片和內容。</p>
+</section>
+
+<section class="sale wrap" id="sale">
+  <div>
+    <h2>冬日療癒祭<b>全館 85 折</b></h2>
+    <p>香氛蠟燭、暖暖抱枕、冬季杯款通通有。冷冷的天，給自己一點小小的溫暖。</p>
+    <button class="light" id="goSale">看優惠商品</button>
+    <p class="fine">活動至 12/31，結帳自動折扣，數量有限售完為止。</p>
+  </div>
+  <div class="pic" id="saleArt" aria-hidden="true"></div>
+</section>
+
+<section class="wrap center" id="how">
+  <h2 class="sec-h">安心購物</h2>
+  <p class="sub">下單、付款、取貨都很簡單</p>
+  <div class="why" style="text-align:left;padding:20px">
+    <div><svg viewBox="0 0 40 40"><rect x="4" y="12" width="32" height="22" rx="3" fill="none" stroke="#a8596b" stroke-width="2.5"/><path d="M4 18h32M12 12V7h16v5" stroke="#a8596b" stroke-width="2.5" fill="none"/></svg><h3>7-11 賣貨便取貨</h3>選離你最近的 7-11，運費 NT$<span class="ship"></span> 由買家負擔，1–3 個工作天出貨。</div>
+    <div><svg viewBox="0 0 40 40"><rect x="4" y="9" width="32" height="22" rx="3" fill="none" stroke="#a8596b" stroke-width="2.5"/><circle cx="20" cy="20" r="5" fill="none" stroke="#a8596b" stroke-width="2.5"/></svg><h3>取貨付款或轉帳</h3>不想先付款就選取貨付款；選轉帳的話，確認入帳後馬上出貨。</div>
+    <div><svg viewBox="0 0 40 40"><path d="M20 34s-13-8-13-17a7 7 0 0 1 13-3a7 7 0 0 1 13 3c0 9-13 17-13 17z" fill="none" stroke="#a8596b" stroke-width="2.5"/></svg><h3>每件都親自挑選</h3>只賣自己也會用、會送朋友的東西，收到有瑕疵 7 天內私訊就幫你處理。</div>
+  </div>
+  <div style="max-width:720px;margin:30px auto 0;text-align:left">
+    <details><summary>多久會出貨？</summary>取貨付款訂單 1–3 個工作天內出貨；轉帳訂單確認入帳後 1–3 個工作天出貨。</details>
+    <details><summary>轉帳後要做什麼？</summary>把帳號後五碼和訂單編號私訊給我們，確認後就出貨。</details>
+    <details><summary>可以退換貨嗎？</summary>商品有瑕疵請在取貨 7 天內私訊，我們會協助換貨或退款。</details>
+  </div>
+</section>
+
+<section class="wrap follow">
+  <div>
+    <h2>新品和優惠，IG 最先知道</h2>
+    <p style="color:var(--soft)">追蹤我們的 IG 和 FB，每週分享新到的小物、使用小日常，還有粉絲限定的小驚喜。</p>
+    <div class="soc">
+      <a href="https://www.instagram.com/" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10a5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4a3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4a1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.4 2.2 2.2 4.4 2.1 7.9C2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.5 2.3 5.7 5.8 5.8c1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.5-.1 5.7-2.3 5.8-5.8c.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.5-2.3-5.7-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1c2.5.1 3.9 1.5 4 4c.1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.5-1.5 3.9-4 4c-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.5-.1-3.9-1.5-4-4c-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.5 1.5-3.9 4-4c1-.1 1.3-.1 4-.1z"/></svg></a>
+      <a href="https://www.facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1c-2.4 0-4 1.5-4 4.1v2.4H7.6V14h2.8v8z"/></svg></a>
+      <a href="https://line.me/" aria-label="LINE"><svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.6 2 11c0 4 3.6 7.3 8.4 7.9c.3.1.8.2.9.5c.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z"/></svg></a>
+    </div>
+  </div>
+  <div class="pic" id="folArt" aria-hidden="true"></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#top">Little Days</a><p>療癒小物選物店<br>客服時間 週一至週五 10:00–18:00</p></div>
+    <div><h4>快速連結</h4><ul><li><a href="#shop">全部商品</a></li><li><a href="#sale">限時優惠</a></li><li><a href="#how">購物須知</a></li></ul></div>
+    <div><h4>聯絡我們</h4><ul><li>IG：@your_shop</li><li>FB：小日子 Little Days</li></ul></div>
+  </div>
+</div>
+<div class="copy">© 2026 小日子 Little Days</div></footer>
+</div>
+
+<div id="mask"></div>
+<aside id="drawer" aria-label="購物車" role="dialog">
+  <div class="dh"><h2 id="dTitle">購物車</h2><button class="ghost" id="close">關閉</button></div>
+  <div class="db" id="db"></div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+/* ====== 店家設定 ====== */
+const SHOP={
+  name:'小日子 Little Days',
+  ship:60,
+  bank:'範例銀行 (000)　帳號 0000-0000-0000-00　戶名 小日子',
+  contact:'IG 私訊 @your_shop',
+  orderUrl:''   // 上線時填 Google 試算表接單網址，訂單會自動送到你那裡
+};
+/* sale: 原價；p: 售價 */
+const P=[
+ {id:'candle',n:'玫瑰琥珀香氛蠟燭',c:'香氛',p:357,sale:420,d:'大豆蠟，暖暖的玫瑰木質香',tag:'冬季限定'},
+ {id:'mug',n:'霧粉手捏陶杯',c:'餐廚',p:298,sale:350,d:'每一只弧度都不一樣，350ml'},
+ {id:'bear',n:'奶霜小熊抱枕',c:'療癒小物',p:390,d:'絨毛超軟，追劇的最佳夥伴',tag:'人氣'},
+ {id:'vase',n:'圓肚玻璃小花瓶',c:'居家',p:260,d:'插一枝花，桌面就有了表情'},
+ {id:'note',n:'柔霧手帳本',c:'文具',p:220,d:'A6 點陣內頁，紙感溫潤好寫'},
+ {id:'key',n:'愛心珍珠鑰匙圈',c:'配件',p:180,d:'淡淡珠光，掛包包很有質感'},
+ {id:'sock',n:'羊毛混紡居家襪',c:'療癒小物',p:169,sale:199,d:'冬天腳不冷，22–25cm'},
+ {id:'coaster',n:'花瓣陶瓷杯墊',c:'餐廚',p:199,d:'吸水快乾，兩入一組'}
+];
+/* ====================== */
+
+const R1='#e8b9c1',R2='#c98593',R3='#a8596b',CR='#fbf0f2';
+const ART={
+ candle:`<rect x="24" y="36" width="52" height="54" rx="6" fill="${R1}"/><rect x="24" y="52" width="52" height="18" fill="${CR}"/><text x="50" y="64" font-size="7" text-anchor="middle" fill="${R3}" font-family="serif">ROSE</text><rect x="48" y="26" width="4" height="10" fill="${R3}"/><path d="M50 10q8 10 0 18q-8-8 0-18z" fill="#f4b27a"/>`,
+ mug:`<path d="M76 44h6a11 11 0 0 1 0 22h-6" stroke="${R2}" stroke-width="6" fill="none"/><path d="M20 34h56v42a12 12 0 0 1-12 12H32a12 12 0 0 1-12-12z" fill="${R1}"/><path d="M20 34h56v8H20z" fill="${R2}"/>`,
+ bear:`<circle cx="30" cy="32" r="11" fill="${R2}"/><circle cx="70" cy="32" r="11" fill="${R2}"/><circle cx="50" cy="58" r="32" fill="${R1}"/><ellipse cx="50" cy="66" rx="12" ry="8" fill="${CR}"/><circle cx="50" cy="63" r="3" fill="${R3}"/>`,
+ vase:`<path d="M42 14h16v14c14 6 20 18 20 32a28 28 0 0 1-56 0c0-14 6-26 20-32z" fill="${R1}" opacity=".75"/><path d="M50 30V4" stroke="${R3}" stroke-width="2"/><circle cx="50" cy="6" r="6" fill="${R3}"/><ellipse cx="50" cy="66" rx="20" ry="16" fill="${CR}" opacity=".6"/>`,
+ note:`<rect x="24" y="12" width="52" height="76" rx="4" fill="${R1}"/><rect x="24" y="12" width="8" height="76" fill="${R2}"/><rect x="40" y="30" width="28" height="18" fill="${CR}"/><path d="M44 36h20M44 42h14" stroke="${R2}" stroke-width="2"/>`,
+ key:`<circle cx="50" cy="14" r="7" fill="none" stroke="${R2}" stroke-width="3"/><path d="M50 21v8" stroke="${R2}" stroke-width="3"/><path d="M50 86S20 66 20 46a15 15 0 0 1 30-6a15 15 0 0 1 30 6c0 20-30 40-30 40z" fill="${R1}"/><circle cx="38" cy="44" r="5" fill="#fff" opacity=".7"/>`,
+ sock:`<path d="M36 8h28v48l14 14a12 12 0 0 1-17 17L40 68q-4-4-4-10z" fill="${R1}"/><path d="M36 8h28v12H36z" fill="${R2}"/><path d="M36 26h28M36 32h28" stroke="${CR}" stroke-width="2"/>`,
+ coaster:`<g fill="${R1}"><ellipse cx="50" cy="26" rx="14" ry="18"/><ellipse cx="74" cy="46" rx="18" ry="14"/><ellipse cx="64" cy="74" rx="14" ry="18" transform="rotate(-30 64 74)"/><ellipse cx="36" cy="74" rx="14" ry="18" transform="rotate(30 36 74)"/><ellipse cx="26" cy="46" rx="18" ry="14"/></g><circle cx="50" cy="52" r="14" fill="${CR}"/>`
+};
+const svg=id=>`<svg viewBox="0 0 100 100" role="img" aria-label="">${ART[id]||''}</svg>`;
+const pic=x=>x.img?`<img src="${x.img}" alt="${x.n}" style="width:100%;height:100%;object-fit:cover">`:svg(x.id);
+const g=(id,x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})">${ART[id]}</g>`;
+const $=s=>document.querySelector(s);
+const money=n=>'NT$'+n.toLocaleString('zh-TW');
+
+$('#heroArt').innerHTML=`<svg viewBox="0 0 300 200"><ellipse cx="150" cy="196" rx="150" ry="14" fill="#fff" opacity=".25"/>${g('vase',10,30,1.6)}${g('candle',140,60,1.4)}${g('mug',200,96,1.05)}</svg>`;
+$('#saleArt').innerHTML=`<svg viewBox="0 0 300 180">${g('bear',0,20,1.5)}${g('candle',120,30,1.4)}${g('sock',200,40,1.1)}</svg>`;
+$('#folArt').innerHTML=svg('coaster');
+document.querySelectorAll('.ship').forEach(e=>e.textContent=SHOP.ship);
+
+const track=(ev,data)=>{try{window.fbq&&fbq('track',ev,{currency:'TWD',...data})}catch(e){}};
+let cart={};try{cart=JSON.parse(localStorage.getItem('cart2')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('cart2',JSON.stringify(cart))}catch(e){}};
+let cat='全部',step='cart',lastOrder='';
+
+function renderBar(){const cats=['全部','優惠中',...new Set(P.map(x=>x.c))];
+  $('#bar').innerHTML=cats.map(c=>`<button aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join('')}
+function renderGrid(){
+  $('#grid').innerHTML=P.filter(x=>cat==='全部'||(cat==='優惠中'?x.sale:x.c===cat)).map(x=>`
+   <article class="p"><div class="img">${pic(x)}${x.tag?`<span class="tag">${x.tag}</span>`:''}</div>
+   <h3>${x.n}</h3><small>${x.d}</small>
+   <div class="price">${money(x.p)}${x.sale?`<s>${money(x.sale)}</s>`:''}</div>
+   <button class="pri" data-add="${x.id}">加入購物車</button></article>`).join('')}
+const items=()=>Object.entries(cart).filter(([,q])=>q>0).map(([id,q])=>({...P.find(x=>x.id===id),q})).filter(x=>x.n);
+const sub=()=>items().reduce((s,x)=>s+x.p*x.q,0);
+const sumHTML=()=>`<div class="sum"><span>商品小計</span><span>${money(sub())}</span><span>7-11 賣貨便運費</span><span>${money(SHOP.ship)}</span><b>總計</b><span class="t">${money(sub()+SHOP.ship)}</span></div>`;
+
+function renderCart(){
+  const n=items().reduce((s,x)=>s+x.q,0);$('#count').textContent=n;const db=$('#db');
+  if(step==='done'){$('#dTitle').textContent='訂單已送出';
+    db.innerHTML=`<p>謝謝你的訂購！${SHOP.orderUrl?'我們已經收到訂單，出貨時會傳 7-11 取貨簡訊給你。':`請按「複製訂單」，貼到 ${SHOP.contact} 給我們。`}</p><pre id="ord"></pre>${SHOP.orderUrl?'':'<button class="pri" id="copy">複製訂單</button> '}<button class="ghost" id="again">繼續逛逛</button>`;
+    $('#ord').textContent=lastOrder;return}
+  if(!n){$('#dTitle').textContent='購物車';db.innerHTML='<p>購物車還是空的，去挑幾樣喜歡的小物吧。</p>';return}
+  if(step==='cart'){$('#dTitle').textContent='購物車';
+    db.innerHTML=items().map(x=>`<div class="item"><div class="img">${pic(x)}</div><div><b>${x.n}</b><br><small>${money(x.p)}</small></div>
+      <div class="qty"><button data-dec="${x.id}" aria-label="減少">−</button><span>${x.q}</span><button data-inc="${x.id}" aria-label="增加">+</button></div></div>`).join('')
+      +sumHTML()+'<button class="pri" id="toCheck" style="width:100%">前往結帳</button>';return}
+  $('#dTitle').textContent='填寫取貨資料';
+  db.innerHTML=`<form id="f" novalidate>
+   <label for="nm">收件人姓名（需與證件相同）</label><input id="nm" autocomplete="name">
+   <label for="ph">手機號碼（取貨簡訊會傳到這支）</label><input id="ph" type="tel" inputmode="numeric" placeholder="09xxxxxxxx">
+   <label for="st">7-11 取貨門市（店名或店號）</label><input id="st" placeholder="例如：大安門市 / 123456">
+   <label>付款方式</label>
+   <div class="pay"><label><input type="radio" name="pay" value="取貨付款" checked>取貨付款</label><label><input type="radio" name="pay" value="銀行轉帳">銀行轉帳</label></div>
+   <div class="box" id="payInfo"></div>
+   <label for="ig">IG / FB / LINE 帳號（方便聯絡）</label><input id="ig">
+   <label for="nt">備註</label><textarea id="nt" rows="2"></textarea>
+   ${sumHTML()}<p class="err" id="err" role="alert"></p>
+   <button class="pri" id="sendBtn" style="width:100%">送出訂單</button>
+   <button type="button" class="ghost" id="back" style="width:100%;margin-top:8px">回購物車</button></form>`;
+  payInfo()}
+function payInfo(){const v=document.querySelector('input[name=pay]:checked').value;
+  $('#payInfo').textContent=v==='銀行轉帳'?`轉帳資訊：${SHOP.bank}。轉帳後請私訊帳號後五碼，確認後出貨。`:'包裹到門市後，取貨時在 7-11 櫃檯付款即可。'}
+const toast=t=>{const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',1800)};
+const openCart=o=>{document.body.classList.toggle('open',o);if(o)renderCart()};
+const go=id=>document.getElementById(id).scrollIntoView({behavior:'smooth'});
+
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.c){cat=t.dataset.c;renderBar();renderGrid()}
+  else if(t.dataset.add){const x=P.find(p=>p.id===t.dataset.add);cart[x.id]=(cart[x.id]||0)+1;save();renderCart();toast(`已加入：${x.n}`);track('AddToCart',{value:x.p,content_ids:[x.id],content_type:'product'})}
+  else if(t.dataset.inc){cart[t.dataset.inc]++;save();renderCart()}
+  else if(t.dataset.dec){cart[t.dataset.dec]--;save();renderCart()}
+  else if(t.id==='cartBtn'){if(step==='done')step='cart';openCart(true)}
+  else if(t.id==='close'){openCart(false)}
+  else if(t.id==='goShop'){go('shop')}
+  else if(t.id==='goSale'){cat='優惠中';renderBar();renderGrid();go('shop')}
+  else if(t.id==='toCheck'){step='form';renderCart();track('InitiateCheckout',{value:sub()+SHOP.ship,num_items:items().length})}
+  else if(t.id==='back'){step='cart';renderCart()}
+  else if(t.id==='again'){step='cart';openCart(false)}
+  else if(t.id==='copy'){navigator.clipboard.writeText(lastOrder).then(()=>toast('已複製'),()=>toast('請長按上面的文字複製'))}
+});
+$('#mask').addEventListener('click',()=>openCart(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')openCart(false)});
+document.addEventListener('change',e=>{if(e.target.name==='pay')payInfo()});
+document.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const v=id=>$('#'+id).value.trim(),err=$('#err');
+  if(!v('nm')||!v('st')){err.textContent='請填寫姓名和取貨門市';return}
+  if(!/^09\d{8}$/.test(v('ph').replace(/\D/g,''))){err.textContent='手機號碼格式是 09 開頭共 10 碼';return}
+  const pay=document.querySelector('input[name=pay]:checked').value;
+  const d=new Date(),no='LD'+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+String(Math.floor(Math.random()*9000)+1000);
+  const total=sub()+SHOP.ship,list=items().map(x=>`${x.n} x${x.q}`).join('、');
+  lastOrder=`【${SHOP.name} 訂單 ${no}】\n`+items().map(x=>`・${x.n} x${x.q}　${money(x.p*x.q)}`).join('\n')
+   +`\n運費：${money(SHOP.ship)}\n總計：${money(total)}\n付款：${pay}\n收件人：${v('nm')}\n手機：${v('ph')}\n7-11 門市：${v('st')}`
+   +(v('ig')?`\n聯絡帳號：${v('ig')}`:'')+(v('nt')?`\n備註：${v('nt')}`:'')+(pay==='銀行轉帳'?`\n\n轉帳資訊：${SHOP.bank}`:'');
+  if(SHOP.orderUrl){
+    $('#sendBtn').disabled=true;$('#sendBtn').textContent='送出中…';
+    try{await fetch(SHOP.orderUrl,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({no,list,total,pay,name:v('nm'),phone:v('ph'),store:v('st'),contact:v('ig'),note:v('nt')})})}
+    catch(x){err.textContent='送出失敗，請檢查網路後再試一次';$('#sendBtn').disabled=false;$('#sendBtn').textContent='送出訂單';return}
+  }
+  track('Purchase',{value:total,content_ids:items().map(x=>x.id),content_type:'product'});
+  cart={};save();step='done';renderCart();
+});
+renderBar();renderGrid();renderCart();
+}
+</script>
+</body>
+</html>
