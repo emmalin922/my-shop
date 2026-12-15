@@ -325,8 +325,8 @@ document.addEventListener('submit',async e=>{
     $('#sendBtn').disabled=true;$('#sendBtn').textContent='送出中…';
     try{const r=await fetch(SHOP.orderUrl,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
       body:JSON.stringify({_subject:`新訂單 ${no}｜${money(total)}｜${pay}`,_template:'table',_captcha:'false','訂單編號':no,'商品':list,'總計':money(total),'付款方式':pay,'收件人':v('nm'),'手機':v('ph'),'7-11門市':v('st'),'聯絡帳號':v('ig'),'備註':v('nt'),'完整訂單':lastOrder})});
-      if(!r.ok)throw 0}
-    catch(x){err.textContent='送出失敗，請檢查網路後再試一次';$('#sendBtn').disabled=false;$('#sendBtn').textContent='送出訂單';return}
+      const j=await r.json().catch(()=>({}));if(!r.ok||String(j.success)!=='true')throw 0}
+    catch(x){err.textContent=`送出失敗，請稍後再試，或把訂單私訊給我們：${SHOP.contact}`;$('#sendBtn').disabled=false;$('#sendBtn').textContent='送出訂單';return}
   }
   track('Purchase',{value:total,content_ids:items().map(x=>x.id),content_type:'product'});
   cart={};save();step='done';renderCart();
